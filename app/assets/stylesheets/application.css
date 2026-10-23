@@ -8,3 +8,18 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+:root {
+  --bg: #0b0f17;        /* sayfa arka planı */
+  --surface: #161b26;   /* kartlar, tema kutusu, sekmeler */
+  --text: #f2f4f8;      /* ana yazı */
+  --muted: #8b93a5;     /* ikincil yazı */
+  --accent: #e53935;    /* kırmızı (BATTLE, butonlar) */
+  --accent-2: #ff3d7f;  /* pembe (ikinci buton) */
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+}
