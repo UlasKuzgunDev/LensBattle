@@ -9,7 +9,7 @@
 |---|---|
 | **Proje Adı** | LensBattle — Fotoğraf Yarışması ve Keşif Platformu |
 | **GitHub Repo URL** | [githup reposu](https://github.com/UlasKuzgunDev/LensBattle) |
-| **Öğrenci Bilgileri** | 1. 60250000070 - Ulaş Kuzgun<br>2. [Öğrenci No] - Yunus Sapan |
+| **Öğrenci Bilgileri** |  60250000070 - Ulaş Kuzgun<br> 60250000039 - Yunus Sapan |
 
 ---
 
