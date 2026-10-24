@@ -2,18 +2,53 @@ body{
     background-color: rgb(30, 31, 37);
 }
 
+#home_header{
+    display: flex;
+    flex-direction: row;
+    padding: 0px 50px;
+    position: fixed;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    top: 0;
+    left: 0;
+    right: 0;
+    box-sizing: border-box;
+    align-items: center;
+}
+
 #title{
     font-family: sans-serif;
     text-transform: uppercase;
     font-size: 60px;
     user-select: none;
     font-weight: 500;
-    padding: 0px 50px;
-    position: fixed;
 }
+
+#sign_buttons{
+    display: flex;
+    gap: 10px;
+}
+
+.sign_button{
+    display: inline-block;
+    background-color: rgb(255, 54, 54);
+    text-decoration: none;
+    color: white;
+    font-family: sans-serif;
+    font-weight: 500;
+    align-content: center;
+    text-align: center;
+    height: 35px;
+    width: 125px;
+    border-radius: 8px;
+}
+
 #title span:first-child{
     color: white;
+    
 }
+
 #title span:last-child{
     color: rgb(255, 54, 54);
 }
