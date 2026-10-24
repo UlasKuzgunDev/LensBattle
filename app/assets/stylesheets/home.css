@@ -32,9 +32,9 @@ body{
 
 .sign_button{
     display: inline-block;
-    background-color: rgb(255, 54, 54);
+    background-color: white;
     text-decoration: none;
-    color: white;
+    color: black;
     font-family: sans-serif;
     font-weight: 500;
     align-content: center;
@@ -42,6 +42,11 @@ body{
     height: 35px;
     width: 125px;
     border-radius: 8px;
+    transition: 150ms;
+}
+.sign_button:hover{
+    background-color: rgb(196, 41, 41);
+    transition: 300ms;
 }
 
 #title span:first-child{
@@ -50,5 +55,5 @@ body{
 }
 
 #title span:last-child{
-    color: rgb(255, 54, 54);
+    color: rgb(196, 41, 41);
 }
