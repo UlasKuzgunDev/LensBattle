@@ -6,7 +6,7 @@ body{
     display: flex;
     flex-direction: row;
     padding: 0px 50px;
-    position: fixed;
+    position: sticky;
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 12px;
@@ -17,6 +17,7 @@ body{
     align-items: center;
     background-color: rgb(30, 31, 37);
     padding-top: 10px;
+    z-index: 1020;
 }
 
 #home_logo{
@@ -57,4 +58,10 @@ body{
 
 #title span:last-child{
     color: rgb(196, 41, 41);
+}
+
+#carouselExampleContent{
+    width: 55%;
+    margin-left: 50%;
+    transform: translateX(-50%);
 }
