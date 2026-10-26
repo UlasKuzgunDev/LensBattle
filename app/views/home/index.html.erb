@@ -1,13 +1,13 @@
-<header id="home_header">
-  <%= image_tag "logo.png", alt: "LensBattle Logo", id: "home_logo", draggable: false %>
-  <div id="sign_buttons">
-    <%= link_to "Giriş Yap", "#", class: "sign_button", draggable: false %>
-    <%= link_to "Kaydol", "#", class: "sign_button", draggable: false %>
+<header id="home-header">
+  <%= image_tag "logo.png", alt: "LensBattle Logo", id: "home-logo", draggable: false %>
+  <div id="sign-buttons">
+    <%= link_to "Giriş Yap", "#", class: "sign-button", draggable: false %>
+    <%= link_to "Kaydol", "#", class: "sign-button", draggable: false %>
   </div>
 </header>
 
 <div class="contains-inline">
-  <div class="card-group">
+  <div class="card-group home-card-group">
   <div class="card home-card">
     <div class="card-body">
       <h4 class="card-title">Card title</h4>
@@ -35,8 +35,8 @@
   </div>
 </div>
 
-<div id="home_example_photos" data-controller="photo-stack">
-  <div id="home_example_photo1" class="home_example_photo" data-action="mouseenter->photo-stack#bringToFront"> <%= image_tag "home_example_photo1.jpg", draggable: false %> </div>
-  <div id="home_example_photo2" class="home_example_photo" data-action="mouseenter->photo-stack#bringToFront"> <%= image_tag "home_example_photo2.jpg", draggable: false %> </div>
-  <div id="home_example_photo3" class="home_example_photo" data-action="mouseenter->photo-stack#bringToFront"> <%= image_tag "home_example_photo3.jpg", draggable: false %> </div>
+<div id="home-example-photos" data-controller="photo-stack">
+  <div id="home-example-photo1" class="home-example-photo" data-action="mouseenter->photo-stack#bringToFront"> <%= image_tag "home_example_photo1.jpg", draggable: false %> </div>
+  <div id="home-example-photo2" class="home-example-photo" data-action="mouseenter->photo-stack#bringToFront"> <%= image_tag "home_example_photo2.jpg", draggable: false %> </div>
+  <div id="home-example-photo3" class="home-example-photo" data-action="mouseenter->photo-stack#bringToFront"> <%= image_tag "home_example_photo3.jpg", draggable: false %> </div>
 </div>

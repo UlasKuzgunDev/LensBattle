@@ -2,7 +2,7 @@ body{
     background-color: rgb(30, 31, 37);
 }
 
-#home_header{
+#home-header{
     display: flex;
     flex-direction: row;
     padding: 0px 50px;
@@ -20,18 +20,18 @@ body{
     z-index: 1020;
 }
 
-#home_logo{
+#home-logo{
     width: 500px;
     transform: rotate(-3deg);
     user-select: none;
 }
 
-#sign_buttons{
+#sign-buttons{
     display: flex;
     gap: 10px;
 }
 
-.sign_button{
+.sign-button{
     display: inline-block;
     background-color: white;
     text-decoration: none;
@@ -46,7 +46,7 @@ body{
     transition: 150ms;
     user-select: none;
 }
-.sign_button:hover{
+.sign-button:hover{
     background-color: rgb(196, 41, 41);
     transition: 300ms;
 }
@@ -60,12 +60,12 @@ body{
     color: rgb(196, 41, 41);
 }
 
-#home_example_photos{
+#home-example-photos{
     position: relative;
     height: 520px;
 }
 
-.home_example_photo{
+.home-example-photo{
     position: absolute;
     top: 10px;
     overflow: hidden;
@@ -77,7 +77,7 @@ body{
     transition: 300ms;
 }
 
-.home_example_photo img{
+.home-example-photo img{
     width: 400px;
     height: 400px;
     object-fit: cover;
@@ -86,27 +86,27 @@ body{
     transition: transform 300ms;
 }
 
-#home_example_photo1{
+#home-example-photo1{
     right: 0;
     transform: translate(70%, -20%) rotate(-8deg);
     z-index: 3;
 }
 
-#home_example_photo2{
+#home-example-photo2{
     transform: translate(-55%, 7%) rotate(8deg);
     z-index: 2;
 }
 
-#home_example_photo3{
+#home-example-photo3{
     transform: translate(-51%, -15%) rotate(-3deg);
     z-index: 1;
 }
 
-#home_example_photos .home_example_photo:hover{
+#home-example-photos .home-example-photo:hover{
     transform: translateY(-10%);
     z-index: 4;
 }
 
-.home_card{
+.home-card-group{
     user-select: none;
 }
