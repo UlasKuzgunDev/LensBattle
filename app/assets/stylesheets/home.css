@@ -93,7 +93,7 @@ body{
 }
 
 #home_example_photo2{
-    transform: translate(-30%, 7%) rotate(8deg);
+    transform: translate(-55%, 7%) rotate(8deg);
     z-index: 2;
 }
 
