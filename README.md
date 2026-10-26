@@ -185,7 +185,7 @@ Arayüz tasarımları Figma ile hazırlanacaktır. Planlanan ana ekranlar:
 | Katman | Teknoloji |
 |---|---|
 | Backend | Ruby on Rails |
-| Frontend | HTML, CSS, JavaScript (Rails ERB şablonları) |
+| Frontend | HTML, CSS, JavaScript, Bootstrap 6 (Rails ERB şablonları) |
 | Veritabanı | PostgreSQL |
 | Dosya işleme | Active Storage + image_processing |
 | Araçlar | Git & GitHub, Draw.io, Figma |
