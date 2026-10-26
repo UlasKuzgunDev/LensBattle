@@ -61,13 +61,18 @@ body{
 }
 
 #home-example-photos{
-    position: relative;
+    position: absolute;
+    top: 280px;
+    left: 0;
+    right: 0;
     height: 520px;
+    pointer-events: none;
 }
 
 .home-example-photo{
     position: absolute;
     top: 10px;
+    pointer-events: auto;
     overflow: hidden;
     border: 20px solid white;
     border-bottom: 100px solid white;
@@ -93,7 +98,7 @@ body{
 }
 
 #home-example-photo2{
-    transform: translate(-55%, 7%) rotate(8deg);
+    transform: translate(-55%, 4%) rotate(16deg);
     z-index: 2;
 }
 
@@ -109,4 +114,7 @@ body{
 
 .home-card-group{
     user-select: none;
+    width: 45%;
+    margin-left: 50%;
+    transform: translateX(-50%);
 }
