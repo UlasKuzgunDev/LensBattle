@@ -60,12 +60,6 @@ body{
     color: rgb(196, 41, 41);
 }
 
-#carouselExampleContent{
-    width: 55%;
-    margin-left: 50%;
-    transform: translateX(-50%);
-}
-
 #home_example_photos{
     position: relative;
     height: 520px;
