@@ -78,7 +78,8 @@ body{
     border: 20px solid white;
     border-bottom: 100px solid white;
     outline: 2px solid black;
-    box-shadow: 3px 3px 7px 3px rgb(42, 42, 42);
+    box-shadow: 3px 3px 10px 5px rgb(42, 42, 42);
+    box-shadow: 3px 3px 10px 5px rgb(42, 42, 42);
     transition: 300ms;
 }
 
@@ -92,20 +93,22 @@ body{
 }
 
 #home_example_photo1{
-    transform: translate(-70%, 15%) rotate(5deg);
+    right: 0;
+    transform: translate(70%, -20%) rotate(-8deg);
     z-index: 3;
 }
 
 #home_example_photo2{
-    transform: translate(-50%, 15%) rotate(-8deg);
+    transform: translate(-30%, 7%) rotate(8deg);
     z-index: 2;
 }
 
 #home_example_photo3{
-    transform: translate(-51%, 0%) rotate(-14deg);
+    transform: translate(-51%, -15%) rotate(-3deg);
     z-index: 1;
 }
 
 #home_example_photos .home_example_photo:hover{
-    transform: translate(0%, -7%);
+    transform: translateY(-10%);
+    z-index: 4;
 }
