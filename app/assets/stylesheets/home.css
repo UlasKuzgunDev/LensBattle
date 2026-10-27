@@ -111,11 +111,3 @@ body{
     transform: translateY(-10%);
     z-index: 4;
 }
-
-.home-card-group{
-    user-select: none;
-    width: 45%;
-    margin-left: 50%;
-    transform: translateX(-50%);
-    margin-top: 20px;
-}

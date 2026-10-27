@@ -6,32 +6,6 @@
   </div>
 </header>
 
-<div class="contains-inline">
-  <div class="card-group home-card-group">
-  <div class="card home-card">
-    <div class="card-body">
-      <h4 class="card-title">Fotoğrafını Çek</h4>
-      <p class="card-text">Fotoğrafçılık becerilerini konuştur ve farklı temalarda birbirinden güzel fotoğraflar çek.</p>
-    </div>
-    <%= image_tag "home_card_photo_1.png", class: "card-img-bottom", alt: "...", draggable: false %>
-  </div>
-  <div class="card home-card">
-    <%= image_tag "home_card_photo_2.png", class: "card-img-top", alt: "...", draggable: false %>
-    <div class="card-body">
-      <h4 class="card-title">Yükle</h4>
-      <p class="card-text">Yakaladığın harika kareleri onlarca farklı kategoride yarışmalara katılmak için yükle.</p>
-    </div>
-  </div>
-  <div class="card home-card">
-    <div class="card-body">
-      <h4 class="card-title">Yarış</h4>
-      <p class="card-text">Yüklediğin fotoğrafları uygun kategoride yarıştır, sıralamada yüksel ve şampiyon ol.</p>
-    </div>
-    <%= image_tag "home_card_photo_3.png", class: "card-img-bottom", alt: "...", draggable: false %>
-  </div>
-  </div>
-</div>
-
 <div id="home-example-photos" data-controller="photo-stack">
   <div id="home-example-photo1" class="home-example-photo" data-action="mouseenter->photo-stack#bringToFront"> <%= image_tag "home_example_photo1.jpg", draggable: false %> </div>
   <div id="home-example-photo2" class="home-example-photo" data-action="mouseenter->photo-stack#bringToFront"> <%= image_tag "home_example_photo2.jpg", draggable: false %> </div>
