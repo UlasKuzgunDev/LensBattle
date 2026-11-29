@@ -1,5 +1,5 @@
 body{
-    background-color: rgb(30, 31, 37);
+    background-color: var(--color-bg);
 }
 
 #home-header{
@@ -15,7 +15,7 @@ body{
     right: 0;
     box-sizing: border-box;
     align-items: center;
-    background-color: rgb(30, 31, 37);
+    background-color: var(--color-bg);
     padding-top: 10px;
     z-index: 1020;
 }
@@ -33,9 +33,9 @@ body{
 
 .sign-button{
     display: inline-block;
-    background-color: white;
+    background-color: var(--color-white);
     text-decoration: none;
-    color: black;
+    color: var(--color-black);
     font-family: sans-serif;
     font-weight: 500;
     align-content: center;
@@ -47,17 +47,17 @@ body{
     user-select: none;
 }
 .sign-button:hover{
-    background-color: rgb(196, 41, 41);
+    background-color: var(--color-red);
     transition: 300ms;
 }
 
 #title span:first-child{
-    color: white;
+    color: var(--color-white);
     
 }
 
 #title span:last-child{
-    color: rgb(196, 41, 41);
+    color: var(--color-red);
 }
 
 #home-example-photos{
@@ -74,11 +74,10 @@ body{
     top: 10px;
     pointer-events: auto;
     overflow: hidden;
-    border: 20px solid white;
-    border-bottom: 100px solid white;
-    outline: 2px solid black;
-    box-shadow: 3px 3px 10px 5px rgb(42, 42, 42);
-    box-shadow: 3px 3px 10px 5px rgb(42, 42, 42);
+    border: 20px solid var(--color-white);
+    border-bottom: 100px solid var(--color-white);
+    outline: 2px solid var(--color-black);
+    box-shadow: 3px 3px 10px 5px var(--color-shadow);
     transition: 300ms;
 }
 

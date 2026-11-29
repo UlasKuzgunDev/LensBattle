@@ -10,16 +10,20 @@
  */
 
 :root {
-  --bg: #0b0f17;        /* sayfa arka planı */
   --surface: #161b26;   /* kartlar, tema kutusu, sekmeler */
-  --text: #f2f4f8;      /* ana yazı */
   --muted: #8b93a5;     /* ikincil yazı */
-  --accent: #e53935;    /* kırmızı (BATTLE, butonlar) */
   --accent-2: #ff3d7f;  /* pembe (ikinci buton) */
+
+  --color-bg: rgb(30, 31, 37);      /* ana sayfa arka planı, header */
+  --color-red: rgb(196, 41, 41);    /* ana vurgu: buton hover, başlık */
+  --color-white: white;             /* buton, başlık, polaroid çerçeve */
+  --color-black: black;             /* buton yazısı, çerçeve dış çizgisi */
+  --color-shadow: rgb(42, 42, 42);  /* fotoğraf gölgesi */
+  --accent-gold: #E8A33D;           /* ikincil vurgu: kazanan, puan, rozet */
 }
 
 body {
   margin: 0;
-  background-color: var(--bg);
-  color: var(--text);
+  background-color: var(--color-bg);
+  color: var(--color-white);
 }
