@@ -2,13 +2,15 @@ import { Controller } from "@hotwired/stimulus"
 
 // Connects to data-controller="photo-stack"
 export default class extends Controller {
+  static targets = ["photo"]
+
   connect() {
     this.top = 4
   }
 
   bringToFront(event){
     if(this.top > 100) this.reset()
-    
+
     this.top += 1
     event.currentTarget.style.zIndex = this.top
   }
