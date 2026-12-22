@@ -34,3 +34,6 @@
 /config/*.key
 
 .vscode/
+
+# Personal notes for the project.
+notes.txt
