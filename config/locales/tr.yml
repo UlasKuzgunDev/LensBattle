@@ -4,4 +4,4 @@ tr:
   home:
     index:
       welcome: "HOŞ GELDİN!"
-      invite: "Kamerana güveniyorsan meydan senin."
+      invite_html: "Kamerana güveniyorsan<br>meydan senin."

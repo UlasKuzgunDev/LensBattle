@@ -142,5 +142,39 @@ body{
     user-select: none;
 }
 #invite-text{
-    position: relative;
+    margin-top: 40px;
+    transform: translateX(-60px);
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 104px;
+    font-weight: 800;
+    font-style: italic;
+    line-height: 1.1;
+    letter-spacing: 3px;
+    color: var(--color-white);
+    user-select: none;
+}
+#invite-text::first-line{
+    font-family: "Barlow", sans-serif;
+    font-size: 44px;
+    font-weight: 500;
+    font-style: normal;
+    letter-spacing: 1px;
+    color: var(--color-muted);
+}
+#invite-text:lang(en){
+    min-width: 720px;
+    white-space: nowrap;
+    letter-spacing: 6px;
+}
+#invite-text:lang(en)::after{
+    width: 320px;
+}
+#invite-text::after{
+    content: "";
+    display: block;
+    width: 200px;
+    height: 8px;
+    margin: 24px auto 0;
+    background-color: var(--color-red);
+    transform: skewX(-20deg);
 }
