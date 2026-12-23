@@ -1,0 +1,11 @@
+<header id="home-header">
+  <%= image_tag "logo.svg", alt: "LensBattle Logo", id: "home-logo", draggable: false %>
+  <div id="sign-buttons">
+    <% if authenticated? %>
+      <%= button_to t("signout"), session_path, method: :delete, class: "sign-button" %>
+    <% else %>
+      <%= link_to t("signin"), new_session_path, class: "sign-button", draggable: false %>
+      <%= link_to t("signup"), new_registration_path, class: "sign-button", draggable: false %>
+    <% end %>
+  </div>
+</header>
