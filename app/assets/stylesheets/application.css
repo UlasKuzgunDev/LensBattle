@@ -20,6 +20,8 @@
   --color-black: black;             /* buton yazısı, çerçeve dış çizgisi */
   --color-shadow: rgb(42, 42, 42);  /* fotoğraf gölgesi */
   --accent-gold: #E8A33D;           /* ikincil vurgu: kazanan, puan, rozet */
+
+  --header-height: 108px;
 }
 
 body {
