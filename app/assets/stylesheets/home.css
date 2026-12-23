@@ -84,6 +84,7 @@ html:has(.intro-section){
     height: 520px;
     pointer-events: none;
     overflow-x: clip;
+    z-index: 0;
 }
 .home-example-photo{
     position: absolute;
@@ -176,4 +177,81 @@ html:has(.intro-section){
     margin: 24px auto 0;
     background-color: var(--color-red);
     transform: skewX(-20deg);
+}
+
+/* Try */
+#try{
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+#try-stage{
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: max(100%, calc((100dvh - var(--header-height)) * 16 / 9));
+    aspect-ratio: 16 / 9;
+    transform: translateX(-50%);
+}
+#try-stage > img{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.try-photo{
+    position: absolute;
+    top: 32.8%;
+    width: 12.4%;
+    aspect-ratio: 1;
+    padding: 0;
+    border: none;
+    background: none;
+    cursor: pointer;
+    mix-blend-mode: multiply;
+    transition: transform 300ms, filter 300ms;
+}
+.try-photo img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#try-photo1{
+    left: 24.1%;
+    transform: rotate(-0.7deg);
+}
+#try-photo2{
+    left: 63.5%;
+    transform: rotate(0.7deg);
+}
+#try .try-photo:hover,
+#try .try-photo.picked{
+    z-index: 1;
+    mix-blend-mode: normal;
+    outline: 8px solid var(--color-white);
+    transform: scale(1.5);
+}
+#try .try-photo.picked{
+    outline-color: var(--color-red);
+}
+.voted .try-photo:not(.picked):not(:hover){
+    filter: grayscale(1) brightness(0.4);
+}
+#try-text{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 32px 20px 12px;
+    text-align: center;
+    background: linear-gradient(transparent, var(--color-bg) 75%);
+    pointer-events: none;
+}
+#try-question{
+    margin: 0;
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: 7dvh;
+    font-weight: 800;
+    font-style: italic;
+    line-height: 1.1;
 }

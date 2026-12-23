@@ -10,6 +10,7 @@ tr:
     index:
       welcome: "HOŞ GELDİN!"
       invite_html: "Kamerana güveniyorsan<br>meydan senin."
+      try_question: "En beğendiğini seç"
   sessions:
     new:
       tagline: "Tekrar hoş geldin."

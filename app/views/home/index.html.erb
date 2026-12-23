@@ -12,8 +12,19 @@
   </div>
 </section>
 
-<section id="try" class="intro-section">
-  <h1 style="position: absolute;left: 50%;transform: translateX(-50%)">Düzenlenecek</h1>
+<section id="try" class="intro-section" data-controller="demo-vote">
+  <div id="try-stage">
+    <%= image_tag "try_scene.jpg", alt: "", draggable: false %>
+    <button type="button" id="try-photo1" class="try-photo" data-demo-vote-target="photo" data-action="demo-vote#pick">
+      <%= image_tag "try_photo1.jpg", alt: "1", draggable: false %>
+    </button>
+    <button type="button" id="try-photo2" class="try-photo" data-demo-vote-target="photo" data-action="demo-vote#pick">
+      <%= image_tag "try_photo2.jpg", alt: "2", draggable: false %>
+    </button>
+  </div>
+  <div id="try-text">
+    <h2 id="try-question"><%= t ".try_question" %></h2>
+  </div>
 </section>
 
 <section id="scoring" class="intro-section">
