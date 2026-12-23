@@ -8,4 +8,8 @@
       <%= link_to t("signup"), new_registration_path, class: "sign-button", draggable: false %>
     <% end %>
   </div>
+  <%= link_to url_for(lang: I18n.locale == :tr ? "en" : "tr"), id: "lang-switch" do %>
+    <i class="fa-solid fa-globe"></i>
+    <%= I18n.locale == :tr ? "EN" : "TR" %>
+  <% end %>
 </header>
