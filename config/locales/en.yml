@@ -30,3 +30,6 @@
 en:
   signin: "Sign in"
   signup: "Sign up"
+  home:
+    index:
+      welcome: "WELCOME!"

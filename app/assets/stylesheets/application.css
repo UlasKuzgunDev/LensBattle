@@ -10,16 +10,22 @@
  */
 
 :root {
-  --surface: #161b26;   /* kartlar, tema kutusu, sekmeler */
-  --muted: #8b93a5;     /* ikincil yazı */
-  --accent-2: #ff3d7f;  /* pembe (ikinci buton) */
+  /* %60 zemin */
+  --color-bg: rgb(30, 31, 37);     /* %60, sayfa arka planı, header */
 
-  --color-bg: rgb(30, 31, 37);      /* ana sayfa arka planı, header */
-  --color-red: rgb(196, 41, 41);    /* ana vurgu: buton hover, başlık */
-  --color-white: white;             /* buton, başlık, polaroid çerçeve */
-  --color-black: black;             /* buton yazısı, çerçeve dış çizgisi */
-  --color-shadow: rgb(42, 42, 42);  /* fotoğraf gölgesi */
-  --accent-gold: #E8A33D;           /* ikincil vurgu: kazanan, puan, rozet */
+  /* %30 ikincil */
+  --color-surface: #2a2c35;        /* %25, yarışma kartı, kutu, form */
+  --color-surface-light: #3a3d49;  /* %5, kart kenarlığı, üstüne gelinen kart */
+
+  /* %10 vurgu */
+  --color-red: #c8161c;            /* %8, ana buton, seçili öğe, büyük başlıkta tek kelime */
+  --accent-gold: #E8A33D;          /* %2, sadece kazanan, puan, rozet */
+
+  /* Yazı ve gölge, orana dahil değil */
+  --color-white: white;            /* başlık, normal yazı, polaroid çerçeve */
+  --color-muted: #8b93a5;          /* tarih, açıklama gibi ikincil yazı */
+  --color-black: black;            /* beyaz buton üstündeki yazı */
+  --color-shadow: rgb(42, 42, 42); /* fotoğraf gölgesi */
 
   --header-height: 108px;
 }
