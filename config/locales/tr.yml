@@ -1,6 +1,7 @@
 tr:
   signin: "Giriş Yap"
   signup: "Kaydol"
+  signout: "Çıkış Yap"
   home:
     index:
       welcome: "HOŞ GELDİN!"
