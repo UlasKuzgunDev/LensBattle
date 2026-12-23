@@ -132,7 +132,7 @@ body{
     font-weight: 800;
     font-style: italic;
     position: absolute;
-    right: 500px;
+    right: 30%;
     transform: rotate(5deg);
     text-shadow: 3px -3px 5px red;
     user-select: none;
