@@ -56,7 +56,24 @@ html:has(.intro-section){
     background-color: var(--color-red);
     transition: 300ms;
 }
-
+#switch-lang{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-surface);
+    color: var(--color-muted);
+    border: 1px solid var(--color-surface-light);
+    width: 50px;
+    height: 35px;
+    border-radius: 20px;
+    gap: 3px;
+    transition: 150ms;
+}
+#switch-lang:hover{
+    background-color: var(--color-surface-light);
+    color: var(--color-white);
+}
 
 /* Home */
 #home-example-photos{
