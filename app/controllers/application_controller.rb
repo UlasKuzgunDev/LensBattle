@@ -12,4 +12,8 @@ class ApplicationController < ActionController::Base
     locale = params[:lang].presence_in(I18n.available_locales.map(&:to_s)) || I18n.default_locale
     I18n.with_locale(locale, &action)
   end
+
+  def default_url_options
+    { lang: params[:lang] }.compact_blank
+  end
 end
