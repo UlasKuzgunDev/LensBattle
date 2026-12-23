@@ -2,7 +2,20 @@ tr:
   signin: "Giriş Yap"
   signup: "Kaydol"
   signout: "Çıkış Yap"
+  back_home: "Ana sayfaya dön"
+  email_address: "E-posta"
+  password: "Şifre"
+  password_confirmation: "Şifre tekrarı"
   home:
     index:
       welcome: "HOŞ GELDİN!"
       invite_html: "Kamerana güveniyorsan<br>meydan senin."
+  sessions:
+    new:
+      tagline: "Tekrar hoş geldin."
+      forgot_password: "Şifremi unuttum"
+  registrations:
+    new:
+      tagline: "Hesap aç, fotoğraflarınla yarış."
+      password_hint: "En az 8 karakter"
+      have_account: "Zaten hesabın var mı?"

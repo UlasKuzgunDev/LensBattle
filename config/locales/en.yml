@@ -31,7 +31,20 @@ en:
   signin: "Sign in"
   signup: "Sign up"
   signout: "Sign out"
+  back_home: "Back to home"
+  email_address: "Email"
+  password: "Password"
+  password_confirmation: "Repeat password"
   home:
     index:
       welcome: "WELCOME!"
       invite_html: "Trust your camera?<br>Join the battle."
+  sessions:
+    new:
+      tagline: "Welcome back."
+      forgot_password: "Forgot password?"
+  registrations:
+    new:
+      tagline: "Create an account and enter your photos."
+      password_hint: "At least 8 characters"
+      have_account: "Already have an account?"

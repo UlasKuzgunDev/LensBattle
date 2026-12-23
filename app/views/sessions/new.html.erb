@@ -1,11 +1,86 @@
-<%= tag.div(flash[:alert], style: "color:red") if flash[:alert] %>
-<%= tag.div(flash[:notice], style: "color:green") if flash[:notice] %>
+<main id="auth">
+  <%= link_to root_path, id: "auth-home" do %>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12 H4 M11 5 L4 12 L11 19" /></svg>
+    <%= t("back_home") %>
+  <% end %>
 
-<%= form_with url: session_path do |form| %>
-  <%= form.email_field :email_address, required: true, autofocus: true, autocomplete: "username", placeholder: "Enter your email address", value: params[:email_address] %><br>
-  <%= form.password_field :password, required: true, autocomplete: "current-password", placeholder: "Enter your password", maxlength: 72 %><br>
-  <%= form.submit "Sign in" %>
+  <section id="auth-card">
+    <div id="auth-intro">
+      <h1 id="auth-title"><%= t("signin") %></h1>
+      <p id="auth-tagline"><%= t ".tagline" %></p>
+      <nav id="auth-links">
+        <%= link_to t(".forgot_password"), new_password_path %>
+        <%= link_to t("signup"), new_registration_path %>
+      </nav>
+    </div>
+
+    <div id="auth-panel">
+      <% if flash[:alert] %>
+        <div class="auth-message auth-message-error" role="alert"><%= flash[:alert] %></div>
+      <% end %>
+      <% if flash[:notice] %>
+        <div class="auth-message" role="status"><%= flash[:notice] %></div>
+      <% end %>
+
+      <%= form_with url: session_path, id: "auth-form" do |form| %>
+        <div class="auth-field">
+          <%= form.label :email_address, t("email_address") %>
+          <div class="auth-focus-frame">
+            <%= form.email_field :email_address, required: true, autofocus: true, autocomplete: "username", value: params[:email_address] %>
+          </div>
+        </div>
+
+        <div class="auth-field">
+          <%= form.label :password, t("password") %>
+          <div class="auth-focus-frame">
+            <%= form.password_field :password, required: true, autocomplete: "current-password", maxlength: 72 %>
+          </div>
+        </div>
+
+        <div class="camera-area">
+          <%= form.button type: :submit, name: nil, class: "camera" do %>
+            <span class="camera-shutter"></span>
+            <svg class="camera-lens" viewBox="0 0 60 60" aria-hidden="true">
+              <circle class="camera-barrel" cx="30" cy="30" r="30" />
+              <circle class="camera-blades" cx="30" cy="30" r="24" />
+              <path class="camera-blades" d="M30 6 L51 42 M51 18 L30 54 M51 42 L9 42 M30 54 L9 18 M9 42 L30 6 M9 18 L51 18" />
+              <circle class="camera-aperture" cx="30" cy="30" r="13" />
+              <circle class="camera-glint" cx="23" cy="21" r="4" />
+            </svg>
+            <span class="camera-label"><%= t("signin") %></span>
+            <span class="camera-bulb"></span>
+            <span class="camera-slot"></span>
+          <% end %>
+          <div class="camera-print"><%= image_tag "home_example_photo3.jpg", alt: "" %></div>
+        </div>
+        <div class="camera-flash"></div>
+      <% end %>
+    </div>
+  </section>
+</main>
+
+<%# Holds the Turbo request until the camera has taken its photo %>
+<%= javascript_tag nonce: true do %>
+  (() => {
+    const form = document.getElementById("auth-form")
+    const camera = form.querySelector(".camera")
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches
+
+    const reset = () => {
+      form.classList.remove("is-shooting")
+      camera.disabled = false
+    }
+
+    form.addEventListener("turbo:before-fetch-request", (event) => {
+      if (reducedMotion) return
+
+      event.preventDefault()
+      camera.disabled = true
+      form.classList.add("is-shooting")
+      setTimeout(() => { if (form.isConnected) event.detail.resume() }, 1150)
+    })
+
+    form.addEventListener("turbo:submit-end", (event) => { if (!event.detail.success) reset() })
+    document.addEventListener("turbo:before-cache", reset, { once: true })
+  })()
 <% end %>
-<br>
-
-<%= link_to "Forgot password?", new_password_path %>
