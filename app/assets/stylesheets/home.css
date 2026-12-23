@@ -124,6 +124,12 @@ body{
 }
 
 /* Welcome */
+#welcome{
+    position: absolute;
+    top: calc(var(--header-height) + 5px);
+    right: 30%;
+    text-align: center;
+}
 #welcome-text{
     font-size: 140px;
     letter-spacing: 7px;
@@ -131,10 +137,10 @@ body{
     font-family: "Barlow Condensed", sans-serif;
     font-weight: 800;
     font-style: italic;
-    position: absolute;
-    right: 30%;
     transform: rotate(5deg);
-    text-shadow: 3px -3px 5px red;
+    text-shadow: 4px -4px 3px var(--color-red);
     user-select: none;
-    top: calc(var(--header-height) + 5px)
+}
+#invite-text{
+    position: relative;
 }

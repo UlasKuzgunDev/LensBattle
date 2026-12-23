@@ -7,7 +7,10 @@
 </header>
 
 <section id="hello" class="intro-section">
-  <p id="welcome-text"><%= t ".welcome" %></p>
+  <div id="welcome">
+    <p id="welcome-text"><%= t ".welcome" %></p>
+    <p id="invite-text"><%= t ".invite" %></p>
+  </div>
   <div id="home-example-photos" data-controller="photo-stack">
     <div id="home-example-photo1" class="home-example-photo" data-action="mouseenter->photo-stack#bringToFront" data-photo-stack-target="photo"> <%= image_tag "home_example_photo1.jpg", draggable: false %> </div>
     <div id="home-example-photo2" class="home-example-photo" data-action="mouseenter->photo-stack#bringToFront" data-photo-stack-target="photo"> <%= image_tag "home_example_photo2.jpg", draggable: false %> </div>
