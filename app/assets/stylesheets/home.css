@@ -4,7 +4,7 @@ html:has(.intro-section){
     scroll-padding-top: var(--header-height);
 }
 .intro-section{
-    min-height: 100dvh;
+    min-height: calc(100dvh - var(--header-height));
     scroll-snap-align: start;
 }
 
