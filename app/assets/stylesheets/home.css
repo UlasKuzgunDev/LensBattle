@@ -53,7 +53,7 @@ body{
 
 #title span:first-child{
     color: var(--color-white);
-    
+
 }
 
 #title span:last-child{
@@ -67,6 +67,7 @@ body{
     right: 0;
     height: 520px;
     pointer-events: none;
+    overflow-x: clip;
 }
 
 .home-example-photo{
@@ -85,7 +86,7 @@ body{
     width: 400px;
     height: 400px;
     object-fit: cover;
-    display: block; 
+    display: block;
     user-select: none;
     transition: transform 300ms;
 }
